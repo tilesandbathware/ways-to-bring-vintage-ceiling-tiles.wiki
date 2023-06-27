@@ -1,5 +1,7 @@
 Vintage ceiling tiles can add a touch of charm and character to any home decor. These intricately designed tiles, often made of tin or metal, were popular in the early 20th century and have recently made a comeback in interior design. If you're looking to incorporate vintage ceiling tiles into your home, here are ten creative ways to do so.
 
+![Vintage Ceiling Tiles](https://i2.paste.pics/927ad44e5cc873b7d6a2b0d9c0d19dc2.png)
+
 ## 1) Ceiling Accent
 The most obvious way to showcase vintage ceiling tiles is by using them as a ceiling accent. Whether you have a plain ceiling or one with minimal architectural details, installing vintage tiles can instantly transform the space. Consider painting the tiles in a complementary colour to enhance their beauty and make them stand out.
 
